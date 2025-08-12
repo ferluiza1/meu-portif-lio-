@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: rgb(0, 0, 0);
+    color:white
+}
+
+
+#portifolio {
+   
+    width: 625px;
+    height: 482px;
+}
+
+.flex-row {
+    margin: 9%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo-destaque {
+    color:#22D4FD ;
+}
+
+.portifolio__texto{
+    font-size: 24px;
+     font-family: "Montserrat", sans-serif;
+   
+}
+
+.portifolio__espaçamento{
+    height: 160px; 
+    width: 650px;
+}
+.portifolio__links {
+    margin: 6%;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between  
+    
+    
+
+}  
+
+.portifolio__botao {
+    background-color: #22D4FD;
+    width: 160px;
+    height: 40px;
+    text-align: center;
+    border-radius: 16px;
+    font-size: 24px;
+    padding: 10.5px  6px;
+    text-decoration: none;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    
+
+}
+  
