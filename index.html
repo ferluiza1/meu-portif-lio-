@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTIFÓLIO</title>
-    <link rel="icon" type="imagem/x-icon" href="F.webp">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="imagem/x-icon" href="./assets/F.webp">
+    <link rel="stylesheet" href="./css/style.css">
     <style>
        
         
@@ -13,8 +13,11 @@
     </style>
 </head>
 <body>
-    <header>
-
+    <header class="cabecalho">
+        <nav class="cabecalho__menu">
+            <a class="cabecalho__menu__link" href="index.html"> <strong> Home <strong> </a>
+            <a class="cabecalho__menu__link" href="about.html"> <strong> Sobre mim <strong> </a>
+        </nav>
     </header>
     <main> 
         <div class="flex-row">
@@ -25,21 +28,27 @@
                 <p class="portifolio__texto" > Olá! Sou Fernana Luiza Assunção, estou estudando para ser uma desenvolvedora Front-end com especialidade em React, HTML e CSS. Quero ajustar pequenos negócios e designers a colocarem em prática boas ideias. Vamos conversar? </p>
 
                 <div class="portifolio__links">
-                    <a class="portifolio__botao" href="https://www.instagram.com/assuncao.fer/#"> Instagram </a>
-                    <a class="portifolio__botao" href="https://github.com/ferluiza1"> GitHub </a>
-                    <a class="portifolio__botao" href="https://www.linkedin.com/in/%20fernanda-luiza-assun%C3%A7%C3%A3o-a49138365"> Linkedin </a>
+                    <h2 class="portifolio__links__subtitulo">Acesse minhas redes:</h2>
+                    <a class="portifolio__botao" class="github" href="https://github.com/ferluiza1">
+                        <img src="./assets/git.png">
+                        GitHub 
+                    </a>
+                    <a class="portifolio__botao" class="linkedin" href="https://www.linkedin.com/in/%20fernanda-luiza-assun%C3%A7%C3%A3o-a49138365"> 
+                        <img src="./assets/linkedin.png">
+                        Linkedin
+
+                     </a>
+                     
                 </div>
 
             </div>
-       
-
-            <div id="img minha">
-                <img src="eu.jpg" alt="imagem da fer" width="550px" height="550px">
-            </div>
-            
+                       
         </div>
 
     </main>
+    <footer class="rodape">
+        Desenvolvido por Fernanda Luiza.
+    </footer>
     
 </body>
 </html> 

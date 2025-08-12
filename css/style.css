@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    /*height: 100vh;*/
+    box-sizing: border-box;
+    background-color: rgb(0, 0, 0);
+    color:white
+}
+.cabecalho{
+    padding: 2% 0 0 9%;
+    height: 0%;
+
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalho__menu__link {
+    text-decoration: none;
+    font-family:"Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color:#22D4FD
+}
+
+.cabecalho__menu__link:hover{
+    color: #fdfdfd;
+}
+
+
+#portifolio {
+   
+    width: 625px;
+    height: 482px;
+    width: 625px;
+    height: 482px;
+}
+
+.flex-row {
+    padding: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.titulo-destaque {
+    color:#22D4FD ;
+}
+
+.portifolio__texto{
+    font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+    margin-left: 9%;
+   
+}
+
+.portifolio__espaçamento{
+    height: 190px; 
+    width: 650px;
+    margin: 0% 9% 0%;
+    display: flex;
+    flex-direction: column;
+   
+}
+
+.portifolio__texto__2 {
+    height: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin: 20% 10%;
+    font-size: 22px;
+}
+
+
+.portifolio__links {
+    margin: 5%;
+    display: flex;
+    gap: 32px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between    
+
+} 
+
+.portifolio__links__subtitulo {
+
+    font-weight: 400;
+    font-family: "Krona One", sans-serif;
+    font-size: 24px;
+    
+    
+}
+
+.portifolio__botao {
+    
+    border: 2px solid #22D4FD;
+    width: 378px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 19px;
+    padding: 16.5px  6px;
+    text-decoration: none;
+    color: #f6f6f6;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;   
+}
+
+.portifolio__botao:hover {
+    background-color: #272727;
+    color: #22D4FD;
+}
+
+.rodape { 
+    margin: 7% 0% 0% 0%;
+    padding: 23.70px;
+    display: flex;
+    justify-content: center;
+    background-color: #22D4FD;
+    color: black;
+    font-family:"Montserrat", sans-serif; 
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+
